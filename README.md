@@ -12,7 +12,8 @@ This project replicates the basic look and feel of Spotify’s web player, focus
 - 📱 Responsive design for different screen sizes.
 - 🎵 Music player section with play/pause, next, and previous buttons (static design).
 - 📂 Sidebar navigation for playlists, albums, and more.
-- 📑 Static content for demonstration purposes.
+- 
+
 
 ---
 
